@@ -4,9 +4,15 @@ GitHub:         RolandJjuuko
 Role:           Group leader and repository manager
 
 What I produced:
-  - Created the public repository ICT1202-CW1-G[no.] and invited all
+  - Created the public repository ICT1202-CW1-G28 and invited all
     11 group members as collaborators.
   - Committed the README starter and GROUP_PLAN.txt (roles, schedule and
     progress table).
   - Checked the commit history each evening and reminded members who had
     not yet committed real work.
+My  main commits(short commit ID);
+  - e5345a0 Initial commit
+  - 6070345 Update group identifier in README
+  - 6184eb0 setup folders and starter file
+  - 07ecc94 I have added the contributions.txt file
+  - 187f7fb (HEAD -> main, origin/main, origin/HEAD) added the project read me and edited my contribution_txt details
