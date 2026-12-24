@@ -1,0 +1,12 @@
+Name:           Jjuuko Roland Peter
+Reg. number:    VU-BCD-2607-3668-DAY
+GitHub:         RolandJjuuko
+Role:           Group leader and repository manager
+
+What I produced:
+  - Created the public repository ICT1202-CW1-G[no.] and invited all
+    11 group members as collaborators.
+  - Committed the README starter and GROUP_PLAN.txt (roles, schedule and
+    progress table).
+  - Checked the commit history each evening and reminded members who had
+    not yet committed real work.
