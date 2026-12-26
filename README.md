@@ -29,13 +29,13 @@ Kyakonye Daniel       VU-BBC-2607-5462-DAY      Documenter
 WHAT THE PROGRAM DOES
 -----------------------------------------------------------------------------
 It asks for a member's shareholding (UGX) and whether the member has
-arrears (Y or N). The dividend rate comes from the shareholding band:
+arrears (1 or 0). The dividend rate comes from the shareholding band:
     below 200000          3%
     200000 to 499999      5%
     500000 and above      8%
 A member with no arrears gets 1% extra. Dividend = shareholding x rate / 100.
 The program prints a dividend slip. If an input is impossible (a negative or
-non-numeric shareholding, or an arrears answer that is not Y or N) it prints
+non-numeric shareholding, or an arrears answer that is not 1 or 0) it prints
 a message naming the wrong input and stops without calculating.
 
 -----------------------------------------------------------------------------
@@ -56,7 +56,7 @@ In Code::Blocks or Dev-C++: open src/cw1_g28.c and choose Build and Run.
 
 Example run:
     Shareholding in UGX: 300000
-    Does the member have arrears? (Y/N): N
+    Does the member have arrears? (1/0): N
     ------------ DIVIDEND SLIP ------------
     Shareholding              300000.00 UGX
     Dividend rate                     6 %
