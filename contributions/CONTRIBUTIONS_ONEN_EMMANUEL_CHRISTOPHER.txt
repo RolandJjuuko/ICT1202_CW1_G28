@@ -1,2 +1,13 @@
 Name: Onen Emmanuel Christopher
-Reg. 
+Reg. number: VU-BCS-2607-3449-DAY
+GitHub: emmanuelonen911-stack
+Role: coder
+
+What i produced:
+-include the standard library and declare variables.
+-Display the heading and accept the shareholding.
+-Validate the shareholding range.
+
+My main commits(short commit ID)
+- 88e382e added my contributions
+- 0621e7b initialised and shareholding validation
