@@ -2,7 +2,6 @@ NAME: LUTAAYA DERRICK
 REG NO: VU-BSF-2607-2024-DAY
 
 =================================================
-
 #include <stdio.h>
 
 int main()
@@ -53,6 +52,22 @@ int main()
     {
         dividend_rate = 0.12;      // 5,000,000 to 100,000,000
     }
+
+    // Determine bonus
+    if (arrears_status == 0)
+    {
+        bonus = 20000;
+    }
+    else
+    {
+        bonus = 0;
+    }
+
+    // Calculate dividend
+    dividend = member_shareholding * dividend_rate;
+
+    // Calculate total payment
+    total_payment = dividend + bonus;
 
     return 0;
 }
