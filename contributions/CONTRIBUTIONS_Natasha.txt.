@@ -1,0 +1,55 @@
+ICT 1202 - COURSEWORK ONE
+
+Day Cohort | Group 28 | Case 23 - Version E
+
+SACCO YEAR-END DIVIDEND CALCULATOR
+
+Name: Mbabazi Natasha
+
+Registration Number: VU-BSF-2607-1442-DAY
+
+GitHub Username: harieah27-create.
+
+Role: Pseudocode Writer
+
+MY CONTRIBUTIONS
+
+Wrote the pseudocode for the whole program using the required course keywords: START, INPUT, OUTPUT, IF, ELSE, END IF and STOP.
+
+Declared the program variables at the beginning.
+
+Prepared the program heading and input prompts for shareholding in UGX and arrears status (0 or 1).
+
+Developed input validation checks for shareholding outside UGX 100,000 to UGX 100,000,000.
+
+Added validation to reject arrears status values other than 0 and 1.
+
+Developed the dividend rate selection rules:
+
+Below UGX 1,000,000: 5%
+
+Below UGX 5,000,000: 8%
+
+Otherwise: 12%
+
+Added the UGX 20,000 bonus rule for members without arrears.
+
+Prepared the dividend and total payment calculations and payment slip.
+
+Worked out personal test case (Row 2):
+
+Shareholding: UGX 1,000,000
+
+Dividend rate: 8%
+
+Dividend: UGX 80,000
+
+Bonus: UGX 20,000
+
+Total payment: UGX 100,000
+
+Checked the pseudocode against the final C program.
+
+MY MAIN GIT COMMITS
+
+[To be completed using actual Git commit IDs and messages.]
