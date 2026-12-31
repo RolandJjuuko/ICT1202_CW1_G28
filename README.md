@@ -69,7 +69,7 @@ Example run:
 -----------------------------------------------------------------------------
 WHAT IS IN THE ZIP
 -----------------------------------------------------------------------------
-src/                  cw1_g28.c (the program)
+src/                  CW2_G28.c (the program)
 design/               ipo_table.pdf, rules_list.txt, pseudocode.txt,
                       flowchart.pdf
 tests/                row0.png, row1.png ... one screenshot per test row,
