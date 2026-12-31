@@ -65,6 +65,29 @@ int main()
     // Calculate total payment
     total_payment = dividend + bonus;
 
+     /*MEMBER 3 Adyero Suzan: member status and dividend payment slip*/
+
+    const char *member_status;
+    if (arrears_status == 0)
+    {
+        member_status = "No Arrears";
+    }
+    else
+    {
+        member_status = "Has Arrears";
+    }
+
+    // DISPLAY DIVIDEND PAY SLIP
+    printf("\n========== DIVIDEND PAYMENT SLIP ==========\n");
+    printf("Shareholding: UGX %.2f\n", member_shareholding);
+    printf("Dividend Rate: %.0f%%\n", dividend_rate * 100);
+    printf("Dividend Amount: UGX %.2f\n", dividend);
+    printf("Bonus Amount: UGX %.2f\n", bonus);
+    printf("Total Payment: UGX %.2f\n", total_payment);
+    printf("Member Status: %s\n", member_status);
+    printf("============================================\n");
+
+
 
     return 0;
 }
