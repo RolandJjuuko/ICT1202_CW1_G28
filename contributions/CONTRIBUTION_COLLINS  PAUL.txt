@@ -1,0 +1,26 @@
+CONTRIBUTION_Collins.txt
+ICT 1202 - Coursework One, Day Cohort, Group 28, Case 23 - Version E
+SACCO year-end dividend calculator
+
+Name:           Collins Paul
+Reg. number:    VU-BCD-2607-1184-DAY
+GitHub:         stonking495
+Role:           Flowchart designer
+
+What I produced:
+  - Drew the flowchart of the whole program in design/flowchart.pdf, from
+    Natasha's and Marvin's pseudocode, using the standard symbols (start/end,
+    input/output, process and decision).
+  - Showed the input checks: shareholding between UGX 100,000 and
+    100,000,000, and arrears status 0 or 1, with a message and END on each
+    invalid case.
+  - Showed the dividend rate decision (below 1,000,000 = 5%, below 5,000,000
+    = 8%, otherwise 12%) and the bonus decision (UGX 20,000 when there are no
+    arrears).
+  - Showed the calculation (dividend = shareholding x rate, total = dividend
+    + bonus) and the payment slip output.
+  - Gave every decision two labelled exits (YES and NO), and checked the
+    chart against the pseudocode and the final C code.
+  - Redrew parts of the chart when the code or pseudocode changed.
+
+
