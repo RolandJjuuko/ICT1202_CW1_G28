@@ -1,0 +1,44 @@
+CONTRIBUTION_Betty.txt
+ICT 1202 - Coursework One, Day Cohort, Group 28, Case 23 - Version E
+SACCO year-end dividend calculator
+
+Name:             NAMUDDU BETTY
+Reg. number:    VU-BBC-2607-1585-DAY
+GitHub:         bettynamuddu448-rgb
+Role:           Problem analyst (rules, constants and boundary values case check and IPO table)
+
+What I produced:
+  - Checked the Case Assignments document and the test-data sheet to confirm
+    our group (Day Cohort, Group 28), case (Case 23) and version (Version E),
+    and the rules and test rows that go with it.
+  - Listed every input with its type and valid values: shareholding as a
+    number from UGX 100,000 to 100,000,000, and arrears status 0 or 1.
+  - Listed the outputs: the heading, the payment slip (shareholding, rate,
+    dividend, bonus, total payment, member status) and the invalid-input
+    messages.
+  - Wrote the Input-Process-Output table, including the rate bands (5%, 8%,
+    12%), the UGX 20,000 no-arrears bonus and the rejection cases, and saved
+    it as design/ipo_table.pdf.
+  - Traced three test rows through the table by hand to check the answers.
+- Turned the Version E rule into a precise list in design/rules_list.txt,
+    marking each rule as a band rule (shareholding) or a category rule
+    (arrears status).
+  - Wrote the band table with both limits and the rate: below 1,000,000 = 5%,
+    1,000,000 to below 5,000,000 = 8%, 5,000,000 and above = 12%, with no
+    gaps or overlaps.
+  - Wrote the category rule: arrears status 0 gives a bonus of UGX 20,000,
+    status 1 gives 0, and the formulas dividend = shareholding x rate and
+    total payment = dividend + bonus.
+  - Listed the named constants the code needs (limits, rates, bonus, minimum
+    and maximum shareholding).
+  - Listed the boundary values to test (99,999 / 100,000, 999,999 /
+    1,000,000, 4,999,999 / 5,000,000, 100,000,000 / 100,000,001) and the
+    invalid inputs, and checked them against the test-data sheet.
+  - Handed the list to the pseudocode writers, the coders and the tester.
+
+My main commits (short commit IDs):
+  [id]  Add rules list for Version E
+  [id]  Add CONTRIBUTION_BETTY.txt
+  (find them with: git log --oneline --author="NAMUDDU BETTY")
+
+

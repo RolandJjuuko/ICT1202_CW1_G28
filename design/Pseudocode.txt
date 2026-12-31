@@ -1,0 +1,116 @@
+ICT1202 -  Pseudocode Txt
+COURSEWORK ONE
+
+DAY COHORT - GROUP 28
+CASE 23 - VERSION E
+
+Student: Natasha
+Registration Number: VU-BSF-2607-1442-DAY
+
+
+PSEUDOCODE: SACCO YEAR-END DIVIDEND CALCULATOR
+
+
+START
+
+    // Declare variables
+    DECLARE member_shareholding, dividend_rate, dividend : REAL
+    DECLARE bonus, total_payment : REAL
+    DECLARE arrears_status : INTEGER
+    DECLARE member_status : STRING
+
+    // Output the program heading
+    OUTPUT "SACCO YEAR-END DIVIDEND CALCULATOR"
+    OUTPUT "Day Cohort - Group 28"
+    OUTPUT "Case 23 - Version E"
+
+    // Get and validate the shareholding
+    OUTPUT "Enter shareholding (UGX): "
+    INPUT member_shareholding
+
+    IF member_shareholding < 100000
+       OR member_shareholding > 100000000 THEN
+        OUTPUT "Invalid shareholding amount."
+        OUTPUT "Enter an amount between UGX 100,000 and UGX 100,000,000."
+        STOP
+    END IF
+
+    // Get and validate the arrears status
+    OUTPUT "Enter arrears status (0 = No Arrears, 1 = Has Arrears): "
+    INPUT arrears_status
+
+    IF arrears_status ? 0 AND arrears_status ? 1 THEN
+        OUTPUT "Invalid arrears status."
+        OUTPUT "Enter 0 for No Arrears or 1 for Has Arrears."
+        STOP
+    END IF
+
+    // Select the dividend rate
+    IF member_shareholding < 1000000 THEN
+        dividend_rate ? 0.05
+    ELSE IF member_shareholding < 5000000 THEN
+        dividend_rate ? 0.08
+    ELSE
+        dividend_rate ? 0.12
+    END IF
+
+    // Determine the bonus and member status
+    IF arrears_status = 0 THEN
+        bonus ? 20000
+        member_status ? "No Arrears"
+    ELSE
+        bonus ? 0
+        member_status ? "Has Arrears"
+    END IF
+
+    // Calculate the payment
+    dividend ? member_shareholding * dividend_rate
+    total_payment ? dividend + bonus
+
+    // Output the payment slip
+    OUTPUT "========== DIVIDEND PAYMENT SLIP =========="
+    OUTPUT "Shareholding: UGX ", member_shareholding
+    OUTPUT "Dividend Rate: ", dividend_rate * 100, "%"
+    OUTPUT "Dividend Amount: UGX ", dividend
+    OUTPUT "Bonus Amount: UGX ", bonus
+    OUTPUT "Total Payment: UGX ", total_payment
+    OUTPUT "Member Status: ", member_status
+    OUTPUT "============================================"
+
+STOP
+
+
+PERSONAL TEST CASE - NATASHA
+
+Registration Number: VU-BSF-2607-1442-DAY
+Last Digit: 2
+Personal Test Row: 2
+
+Input:
+Shareholding = UGX 1,000,000
+Arrears Status = 0
+
+Expected Output:
+Dividend Rate = 8%
+Dividend Amount = UGX 80,000
+Bonus = UGX 20,000
+Total Payment = UGX 100,000
+
+SAMPLE OUTPUT (PERSONAL TEST CASE)
+
+SACCO YEAR-END DIVIDEND CALCULATOR
+Day Cohort - Group 28
+Case 23 - Version E
+Enter shareholding (UGX): 1000000
+Enter arrears status (0 = No Arrears, 1 = Has Arrears): 0
+========== DIVIDEND PAYMENT SLIP ==========
+Shareholding: UGX 1,000,000
+Dividend Rate: 8%
+Dividend Amount: UGX 80,000
+Bonus Amount: UGX 20,000
+Total Payment: UGX 100,000
+Member Status: No Arrears
+============================================
+
+END OF PSEUDOCODE
+
