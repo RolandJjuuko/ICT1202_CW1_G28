@@ -1,9 +1,6 @@
 Repository: https://github.com/RolandJjuuko/ICT1202-CW1-G28
 Final tag:  cw1-final
-Commit ID:  [full 40-character ID from: git rev-parse cw1-final]
-
-ICT 1202 Programming Fundamentals - Coursework One: Decision Problems
-Victoria University, Kampala
+Commit ID:  e0d70f0ba92b9c6a8896c3a817251b48def47525
 
 Group number:      G28
 Case and version:  SACCO Loans, Task E: Year-end dividend (1)
