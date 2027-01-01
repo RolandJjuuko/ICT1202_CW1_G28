@@ -1,0 +1,18 @@
+Name: Kyakonye Daniel
+Reg. number: VU-BBC-2607-5462-DAY
+GitHub: kyakonyedaniel-cpu
+Role: Tester - Member 3 (bonus and calculations) and Member 4 (payment slip, integration and testing) sections, as assigned by the group leader / Mwijuka Joshua from SACCO_Group_28_Task_Breakdown.pdf
+
+What I produced:
+ - Got the code from the repository (src/CW2_G28.c), compiled it, and ran the complete program.
+ - Ran and checked every test row for Case 23 Version E (valid boundaries 100,000; 999,999/1,000,000; 4,999,999/5,000,000; 100,000,000, and invalid shareholding/arrears cases) against the expected dividend, bonus and total payment. All 14 test rows passed.
+ - Member 3 tests: UGX 1,000,000 with no arrears gives dividend UGX 80,000 + bonus UGX 20,000 = total UGX 100,000; bonus/no-bonus and member-status text checked on every valid slip.
+ - Member 4 tests: verified the payment slip format, integration of all four sections into one program, and valid/invalid input handling.
+ - Leader's invalid-input crash test: ran 13 invalid cases (50,000, 0, negative, above maximum, huge number, 1e20, text ABC, arrears 99, EOF/no input, decimal arrears 0.5, decimal shareholding, trailing text). The program did not crash or hang in any case (exit code 0, clean invalid-input message).
+ - Personal test row (last digit 2): 1,000,000 / arrears 0, saved as tests/row2_Kyakonye_Daniel.png.
+ - Saved screenshot evidence in tests/: row01.png to row14.png and crash01 to crash06 screenshots.
+ - Wrote the tester report tests/Tester_Report_Kyakonye_Daniel.docx with the results table, Member 3/4 findings, crash-test results and embedded screenshots.
+ - Reported tester findings: shareholding scanf result is not checked for non-numeric/EOF input, decimal arrears 0.5 is read as 0, and README.md rules do not match the final Version E program.
+
+My main commits (short commit IDs):
+ e2e86ee Add tester evidence: test row screenshots, personal Row 2, Member 3/4 tests and invalid-input crash test
