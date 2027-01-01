@@ -1,0 +1,79 @@
+ICT_1202 - Coursework One, Task E (SACCO year end dividend), Group 28
+Isabirye Marvin
+Reg No: VU-BSE-2607-4020-DAY
+Course: Bachelor of Science in Education (BSE)
+Role: Pseudocode writer
+
+START
+
+DECLARE shareholding, arrears, rate, dividend, bonus, total
+DECLARE RATE1 = 5, RATE2 = 8, RATE3 = 12
+DECLARE BONUS_AMOUNT = 20000
+DECLARE MIN = 100000, MAX = 100000000
+
+DISPLAY "SACCO YEAR-END DIVIDEND CALCULATOR"
+DISPLAY "Day Cohort - Group 28"
+DISPLAY "Case 23 - Version E"
+
+DISPLAY "Enter the member's shareholding in UGX:"
+INPUT shareholding
+
+DISPLAY "Does the member have arrears? (1 = Yes, 0 = No):"
+INPUT arrears
+
+IF shareholding < MIN OR shareholding > MAX THEN
+    DISPLAY "Rejected: Shareholding must be between 100000 and 100000000"
+    STOP
+END IF
+
+IF arrears <> 1 AND arrears <> 0 THEN
+    DISPLAY "Rejected: Member has arrears must be 1 or 0"
+    STOP
+END IF
+
+IF shareholding <= 999999 THEN
+    rate = RATE1
+ELSE IF shareholding <= 4999999 THEN
+    rate = RATE2
+ELSE
+    rate = RATE3
+END IF
+
+dividend = shareholding * rate / 100
+
+IF arrears = 0 THEN
+    bonus = BONUS_AMOUNT
+ELSE
+    bonus = 0
+END IF
+
+total = dividend + bonus
+
+DISPLAY "========== DIVIDEND PAYMENT SLIP =========="
+DISPLAY "Shareholding: UGX ", shareholding
+DISPLAY "Dividend Rate: ", rate, "%"
+DISPLAY "Dividend Amount: UGX ", dividend
+DISPLAY "Bonus Amount: UGX ", bonus
+DISPLAY "Total Payment: UGX ", total
+DISPLAY "==========================================="
+
+STOP
+
+SAMPLE OUTPUT (PERSONAL TEST CASE)
+
+Input:
+Enter shareholding (UGX): 1000000
+Enter arrears status (0 = No Arrears, 1 = Has Arrears): 0
+
+SACCO YEAR-END DIVIDEND CALCULATOR
+Day Cohort - Group 28
+Case 23 - Version E
+========== DIVIDEND PAYMENT SLIP ==========
+Shareholding: UGX 1,000,000
+Dividend Rate: 8%
+Dividend Amount: UGX 80,000
+Bonus Amount: UGX 20,000
+Total Payment: UGX 100,000
+
+
+END OF PSEUDOCODE

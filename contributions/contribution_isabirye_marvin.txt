@@ -1,0 +1,22 @@
+
+ICT_1202 - Coursework One, Task E (SACCO year end dividend), Group 28
+Isabirye Marvin
+Reg No: VU-BSE-2607-4020-DAY
+Course: Bachelor of Science in Education (BSE)
+Role: Pseudocode writer
+
+MY CONTRIBUTION:
+
+I contributed the Pseudocode for Case 23 - Version E (SACCO Loans / SACCO Year-End Dividend Calculator) for Group 28.
+
+What I did:
+- Wrote the START, DECLARE and INPUT section for shareholding and arrears
+- Wrote the validation checks for shareholding (100000 to 100000000) and arrears (1 or 0)
+- Wrote the rate selection logic: 5% for 100000-999999, 8% for 1000000-4999999, 12% for 5000000-100000000
+- Wrote the dividend calculation: Dividend = Shareholding x Rate / 100
+- Wrote the bonus logic: Bonus = 20000 when arrears = 0, otherwise Bonus = 0
+- Wrote the total calculation: Total = Dividend + Bonus
+- Wrote the Dividend Payment Slip output display
+- Tested the pseudocode with the sample input Shareholding = 1000000, Arrears = 0, giving Total = 100000
+
+File submitted: MARVIN_PSEUDOCODE.txt
