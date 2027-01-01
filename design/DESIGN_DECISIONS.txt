@@ -1,0 +1,122 @@
+What our program does:
+It asks for a member's shareholding (UGX) and arrears status (0 = no arrears,
+1 = has arrears). The shareholding must be from UGX 100,000 to 100,000,000.
+The dividend rate is 5% below 1,000,000, 8% below 5,000,000 and 12% above
+that. A member with no arrears gets a bonus of UGX 20,000. It works out
+dividend = shareholding x rate and total payment = dividend + bonus, then
+prints a payment slip. If an input is not valid, it prints a message and
+stops without calculating.
+=============================================================================
+
+DECISION 1: An else-if ladder for the dividend rate
+-----------------------------------------------------------------------------
+What we chose:    if / else if / else on the shareholding.
+What else we considered:
+                  A switch statement, or three separate if statements.
+Why we chose it:  The rate depends on a range of values (below 1,000,000,
+                  below 5,000,000, and above). A switch only works with
+                  exact values, so it cannot test a range. With three
+                  separate ifs, more than one could be true and the rate
+                  could be set twice. An else-if ladder stops at the first
+                  true test, so exactly one rate is chosen.
+
+DECISION 2: Test only the upper limit of each band
+-----------------------------------------------------------------------------
+What we chose:    shareholding < 1,000,000, then shareholding < 5,000,000,
+                  and the last else covers everything above.
+What else we considered:
+                  Testing both limits in every branch, for example
+                  shareholding >= 1000000 && shareholding < 5000000.
+Why we chose it:  When the program reaches an else-if, the earlier test has
+                  already failed, so the lower limit is already known.
+                  One test per band is shorter and has fewer places for a
+                  wrong < or <= to hide. Using < means exactly 1,000,000
+                  gets 8% and exactly 5,000,000 gets 12%, as the rule says.
+
+DECISION 3: Store money and rates as double
+-----------------------------------------------------------------------------
+What we chose:    double for the shareholding, the rate, the dividend, the
+                  bonus and the total payment. The rates are written as
+                  decimals (0.05, 0.08, 0.12).
+What else we considered:
+                  int for the money, with the rate as a whole number of
+                  percent.
+Why we chose it:  A rate such as 0.05 is a decimal and a dividend can have
+                  shillings and cents (for example 999,999 x 0.05 =
+                  49,999.95). int would throw the decimals away and give a
+                  wrong payment. double keeps them, and we print two decimal
+                  places on the slip.
+
+DECISION 4: Check that the input is a number, then check its range
+-----------------------------------------------------------------------------
+What we chose:    Read with scanf and check that it returned 1 (a number was
+                  read). Then reject a shareholding below 100,000 or above
+                  100,000,000.
+What else we considered:
+                  Checking only the range, or trusting the user to type a
+                  number.
+Why we chose it:  If the user types letters, scanf fails and the variable is
+                  never set, so the range check alone would test a wrong
+                  value. Checking scanf's result first catches letters, and
+                  the range check then catches numbers that are too small or
+                  too big. Both cases print a message that names the wrong
+                  input.
+
+DECISION 5: Arrears status as a whole number (0 or 1), with if / else
+-----------------------------------------------------------------------------
+What we chose:    An int read as 0 (no arrears) or 1 (has arrears). It is
+                  checked to be 0 or 1, then an if / else decides the bonus
+                  and the status text.
+What else we considered:
+                  Asking for a letter (Y or N) and using a switch.
+Why we chose it:  The specification uses the numbers 0 and 1, so we kept the
+                  same input so the program matches the test data. There are
+                  only two valid answers, so one if / else is the simplest
+                  way to choose between them, and the earlier check already
+                  guarantees no other value reaches it.
+
+DECISION 6: The no-arrears bonus is a fixed amount added after the dividend
+-----------------------------------------------------------------------------
+What we chose:    bonus = 20000 when there are no arrears, else 0. The total
+                  payment is dividend + bonus.
+What else we considered:
+                  Adding the bonus to the rate as extra percent, or working
+                  it out before the rate is chosen.
+Why we chose it:  The rule gives a fixed amount in UGX, not a percentage.
+                  Adding it after the dividend is calculated keeps the
+                  dividend and the bonus as separate lines on the slip, so
+                  the member can see both.
+
+DECISION 7: Stop the program when the input is invalid
+-----------------------------------------------------------------------------
+What we chose:    Print a message that names the wrong input and the allowed
+                  values, then end the program with return 1, without any
+                  calculation.
+What else we considered:
+                  Asking the user again in a loop until the input is valid.
+Why we chose it:  The client's rule is to reject invalid input and not
+                  calculate. Stopping is the simplest way to be sure that a
+                  payment slip is never printed from wrong data. A loop is a
+                  topic we have not yet learned and would be harder for all
+                  members to explain.
+
+DECISION 8: Rates, limits and the bonus as named constants
+-----------------------------------------------------------------------------
+What we chose:    #define lines at the top of the file, such as BAND1_LIMIT,
+                  BAND1_RATE, MIN_SHARES, MAX_SHARES and NO_ARREARS_BONUS.
+What else we considered:
+                  Typing the numbers directly where they are used.
+Why we chose it:  If the SACCO changes a rate or limit, it is changed in one
+                  place. The code is easier to read (BAND1_RATE instead of a
+                  bare 0.05), and the brief requires rates to be named
+                  constants.
+
+DECISION 9: Lined-up slip using printf field widths
+-----------------------------------------------------------------------------
+What we chose:    printf with widths such as %-18s for the label and %12.2f
+                  for the amount, with UGX before each amount.
+What else we considered:
+                  Separating the label and the amount with tabs or spaces.
+Why we chose it:  Tabs line up differently on different screens. Fixed field
+                  widths put every amount in the same column whatever its
+                  size, and the brief asks for lined-up labels and amounts.

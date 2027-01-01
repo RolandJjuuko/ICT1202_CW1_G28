@@ -14,16 +14,16 @@ MEMBERS
 Name                  Reg. number                    Role
 Jjuuko Roland Peter   VU-BCD-2607-3668-DAY      Group leader
 Namuddu Betty         VU-BBC-2607-1585-DAY      Problem analyst
-Ssembalirwa Salim     VU-DIT-2607-5368-DAY      Problem analyst
+//Ssembalirwa Salim     VU-DIT-2607-5368-DAY      Problem analyst
 Isabirye Marvin       VU-BSE-2607-4020-DAY      Pseudocode writer
 Mbabazi Natasha       VU-BSF-2607-1442-DAY      Pseudocode writer
 Collins Paul          VU-BCD-2607-1184-DAY      Flowchart designer
 Lutaaya Derrick       VU-BSF-2607-2425-DAY      Coder 1 (main, banner, input)
 Otuma John            VU-BBC-2607-0439-DAY      Coder 2 (band rules)
-Oned Emmanuel         VU-BCS-2607-3449-DAY      Coder 3 (arrears rule)
+Onen Emmanuel         VU-BCS-2607-3449-DAY      Coder 3 (arrears rule)
 Sserubbo Travour      VU-BSF-2607-1968-DAY      Coder 4 (slip, extensions)
 Mwijuka Joshua        VU-BCD-2607-4526-DAY      Tester
-Kyakonye Daniel       VU-BBC-2607-5462-DAY      Documenter
+Kyakonye Daniel       VU-BBC-2607-5462-DAY      Tester
 
 -----------------------------------------------------------------------------
 WHAT THE PROGRAM DOES
