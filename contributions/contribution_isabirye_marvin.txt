@@ -19,4 +19,5 @@ What I did:
 - Wrote the Dividend Payment Slip output display
 - Tested the pseudocode with the sample input Shareholding = 1000000, Arrears = 0, giving Total = 100000
 
-File submitted: MARVIN_PSEUDOCODE.txt
+My main commits (short commit IDs):
+e1ffdd35571a   added the pseudocode

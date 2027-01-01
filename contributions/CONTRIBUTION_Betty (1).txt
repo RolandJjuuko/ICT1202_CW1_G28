@@ -1,6 +1,4 @@
-CONTRIBUTION_Betty.txt
-ICT 1202 - Coursework One, Day Cohort, Group 28, Case 23 - Version E
-SACCO year-end dividend calculator
+
 
 Name:             NAMUDDU BETTY
 Reg. number:    VU-BBC-2607-1585-DAY
@@ -37,8 +35,8 @@ What I produced:
   - Handed the list to the pseudocode writers, the coders and the tester.
 
 My main commits (short commit IDs):
-  [id]  Add rules list for Version E
-  [id]  Add CONTRIBUTION_BETTY.txt
-  (find them with: git log --oneline --author="NAMUDDU BETTY")
+  5736dab5023c  added the problem analysis
+  a22925af8874   Update README.md
+
 
 

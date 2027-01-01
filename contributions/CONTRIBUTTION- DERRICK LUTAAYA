@@ -4,3 +4,6 @@ REG NO: VU-BSF-2607-2024-DAY
 What I have done?
 -Created arrears validation, dividend rate and dividend bonus.
 
+My main commits (short commit IDs):
+ 72209fe1213a  Implement bonus calculation and total payment update
+  5a9e65a3b1c8   arrears validation and dividend rate

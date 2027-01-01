@@ -7,3 +7,8 @@ What I produced:
 • Payment Slip Output: Formatted the final command display to neatly present member details, shareholding, dividend, bonus, and total payout.
 • Code Integration: Merged all four group sections into a single, as a whole C program with unified variables and sequential flow.
 • Testing & Debugging: Compiled the program in Code::Blocks, fixed merge errors, and verified functionality using both valid and invalid test inputs.
+
+
+My main commits (short commit IDs):
+  d56aaea59462  added the code
+  ffa9da0bb37b   OUTPUT ,INTEGRATION AND TESTING

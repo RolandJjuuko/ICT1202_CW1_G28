@@ -16,3 +16,4 @@ My  main commits(short commit ID);
   - 6184eb0 setup folders and starter file
   - 07ecc94 I have added the contributions.txt file
   - 187f7fb (HEAD -> main, origin/main, origin/HEAD) added the project read me and edited my contribution_txt details
+  - 1aa9d8b363a5 added some documentation like the Design_Decisions, Verified some work

@@ -23,4 +23,6 @@ What I produced:
     chart against the pseudocode and the final C code.
   - Redrew parts of the chart when the code or pseudocode changed.
 
-
+My main commits (short commit IDs):
+  577e99c113dd   Add files via upload
+ 
