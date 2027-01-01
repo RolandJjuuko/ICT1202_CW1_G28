@@ -1,0 +1,7 @@
+NAME:MWIJUKA JOSHUA 
+REG NUMBER:VU-BCD-2607-4526-DAY
+ROLE:TESTER
+What i produced
+I produced test screenshots from row0 to row6 and my personal test screenshot.
+My main commit (short id commit)
+4a75c00 (HEAD -> 4a75cOO add test screenshots for row03,row04,row05,row06,row0 and personal test screenshot row7 for Mwijuka Joshua
