@@ -1,0 +1,40 @@
+RULES LIST - ICT 1202 Coursework One
+
+
+INPUTS AND VALID VALUES
+  Shareholding (UGX)   a number from 100,000 to 100,000,000
+  Arrears status       a whole number: 0 = no arrears, 1 = has arrears
+
+BAND RULE (decided by a range: the shareholding)
+  Band   Shareholding (UGX)               Rate    Constant names
+  1      below 1,000,000                  5%      BAND1_LIMIT 1000000, BAND1_RATE 0.05
+  2      1,000,000 to below 5,000,000     8%      BAND2_LIMIT 5000000, BAND2_RATE 0.08
+  3      5,000,000 and above              12%     BAND3_RATE 0.12
+
+CATEGORY RULE (decided by an exact answer: arrears status)
+  Status 0 (no arrears)   bonus UGX 20,000   NO_ARREARS_BONUS 20000
+  Status 1 (has arrears)  bonus UGX 0
+
+OTHER NAMED CONSTANTS
+  MIN_SHARES 100000, MAX_SHARES 100000000
+
+FORMULAS
+  dividend = shareholding x rate
+  total payment = dividend + bonus
+
+INVALID INPUT (message naming the wrong input, then stop, no calculation)
+  Shareholding not a number, below 100,000, or above 100,000,000
+  Arrears status not a number, or not 0 or 1
+
+BOUNDARY VALUES TO TEST
+  Shareholding   Arrears   Expected
+  99999          0         rejected
+  100000         1         5%,  dividend 5000.00,     total 5000.00
+  999999         0         5%,  dividend 49999.95,    total 69999.95
+  1000000        0         8%,  dividend 80000.00,    total 100000.00
+  4999999        1         8%,  dividend 399999.92,   total 399999.92
+  5000000        1         12%, dividend 600000.00,   total 600000.00
+  100000000      0         12%, dividend 12000000.00, total 12020000.00
+  100000001      0         rejected
+  300000         2         rejected (arrears status)
+  abc            -         rejected (not a number)
